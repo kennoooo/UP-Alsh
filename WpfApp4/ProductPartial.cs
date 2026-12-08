@@ -51,7 +51,7 @@ namespace WpfApp4
                 if (File.Exists(placeholderPath))
                     return placeholderPath;
 
-                return "/Resources/picture.png";
+                return "/Photos/picture.png";
             }
         }
 
