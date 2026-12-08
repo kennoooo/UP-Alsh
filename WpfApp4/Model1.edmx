@@ -54,7 +54,7 @@
           </Key>
           <Property Name="ID" Type="int" Nullable="false" />
           <Property Name="SKU" Type="nvarchar" MaxLength="255" />
-          <Property Name="_Item_name_ID" Type="int" />
+          <Property Name="Item_name_ID" Type="int" />
           <Property Name="Price" Type="float" />
           <Property Name="Supplier_ID" Type="int" />
           <Property Name="Manufacturer_ID" Type="int" />
@@ -182,7 +182,7 @@
               <PropertyRef Name="ID" />
             </Principal>
             <Dependent Role="Product$">
-              <PropertyRef Name="_Item_name_ID" />
+              <PropertyRef Name="Item_name_ID" />
             </Dependent>
           </ReferentialConstraint>
         </Association>
@@ -379,7 +379,7 @@
           </Key>
           <Property Name="ID" Type="Int32" Nullable="false" />
           <Property Name="SKU" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
-          <Property Name="C_Item_name_ID" Type="Int32" />
+          <Property Name="Item_name_ID" Type="Int32" />
           <Property Name="Price" Type="Double" />
           <Property Name="Supplier_ID" Type="Int32" />
           <Property Name="Manufacturer_ID" Type="Int32" />
@@ -473,7 +473,7 @@
               <PropertyRef Name="ID" />
             </Principal>
             <Dependent Role="Product_">
-              <PropertyRef Name="C_Item_name_ID" />
+              <PropertyRef Name="Item_name_ID" />
             </Dependent>
           </ReferentialConstraint>
         </Association>
@@ -597,7 +597,7 @@
             </Dependent>
           </ReferentialConstraint>
         </Association>
-        <EntityContainer Name="Entities4" annotation:LazyLoadingEnabled="true">
+        <EntityContainer Name="Entities5" annotation:LazyLoadingEnabled="true">
           <EntitySet Name="Item_name_" EntityType="Self.Item_name_" />
           <EntitySet Name="Manufacturer_" EntityType="Self.Manufacturer_" />
           <EntitySet Name="Order_status_" EntityType="Self.Order_status_" />
@@ -661,7 +661,7 @@
     <!-- C-S mapping content -->
     <edmx:Mappings>
       <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
-        <EntityContainerMapping StorageEntityContainer="Хранилище Import_PRModelContainer" CdmEntityContainer="Entities4">
+        <EntityContainerMapping StorageEntityContainer="Хранилище Import_PRModelContainer" CdmEntityContainer="Entities5">
           <EntitySetMapping Name="Item_name_">
             <EntityTypeMapping TypeName="Import_PRModel.Item_name_">
               <MappingFragment StoreEntitySet="Item_name$">
@@ -715,7 +715,7 @@
               <MappingFragment StoreEntitySet="Product$">
                 <ScalarProperty Name="ID" ColumnName="ID" />
                 <ScalarProperty Name="SKU" ColumnName="SKU" />
-                <ScalarProperty Name="C_Item_name_ID" ColumnName="_Item_name_ID" />
+                <ScalarProperty Name="Item_name_ID" ColumnName="Item_name_ID" />
                 <ScalarProperty Name="Price" ColumnName="Price" />
                 <ScalarProperty Name="Supplier_ID" ColumnName="Supplier_ID" />
                 <ScalarProperty Name="Manufacturer_ID" ColumnName="Manufacturer_ID" />

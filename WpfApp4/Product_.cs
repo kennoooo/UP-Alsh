@@ -22,7 +22,7 @@ namespace WpfApp4
     
         public int ID { get; set; }
         public string SKU { get; set; }
-        public Nullable<int> C_Item_name_ID { get; set; }
+        public Nullable<int> Item_name_ID { get; set; }
         public Nullable<double> Price { get; set; }
         public Nullable<int> Supplier_ID { get; set; }
         public Nullable<int> Manufacturer_ID { get; set; }

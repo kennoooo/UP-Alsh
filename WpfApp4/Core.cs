@@ -8,7 +8,7 @@ namespace WpfApp4
 {
     internal class Core
     {
-        public static Entities4 DB = new Entities4();
+        public static Entities5 DB = new Entities5();
 
         public static Users_ CurrentUser;
     }

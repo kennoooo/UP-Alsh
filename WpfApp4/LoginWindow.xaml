@@ -18,10 +18,10 @@
             <PasswordBox x:Name="PasswordBox" Height="32" FontSize="14" VerticalContentAlignment="Center" Padding="5,0"/>
 
             <Button Content="Войти" Height="36" Margin="0,20,0,10" FontSize="15" FontWeight="Bold"
-                    Background="#00FA9A" Click="LoginButton_Click"/>
+                    Background="#009910" Click="LoginButton_Click"/>
 
             <Button Content="Войти как гость" Height="32" FontSize="14"
-                    Background="#7FFF00" Click="GuestButton_Click"/>
+                    Background="#009970" Click="GuestButton_Click"/>
         </StackPanel>
     </Grid>
 </Window>
