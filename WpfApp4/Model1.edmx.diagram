@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="46c24137ce384e09aadc0af668fa5f4b" Name="Diagram1">
+        <EntityTypeShape EntityType="Import_PRModel.Item_name_" Width="1.5" PointX="0.75" PointY="5.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Import_PRModel.Manufacturer_" Width="1.5" PointX="0.75" PointY="8.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Import_PRModel.Order_status_" Width="1.5" PointX="3" PointY="9.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Import_PRModel.Orders_" Width="1.5" PointX="5.25" PointY="4.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Import_PRModel.Pickup_point_" Width="1.5" PointX="3" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Import_PRModel.Product_" Width="1.5" PointX="3" PointY="3.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Import_PRModel.Product_category_" Width="1.5" PointX="0.75" PointY="10.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Import_PRModel.Products_sizes_" Width="1.5" PointX="5.25" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Import_PRModel.Role_" Width="1.5" PointX="0.75" PointY="18.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Import_PRModel.Size_range_" Width="1.5" PointX="0.75" PointY="13" IsExpanded="true" />
+        <EntityTypeShape EntityType="Import_PRModel.Suplier_" Width="1.5" PointX="0.75" PointY="15.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Import_PRModel.sysdiagrams" Width="1.5" PointX="7.75" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Import_PRModel.Users_" Width="1.5" PointX="3" PointY="18.125" IsExpanded="true" />
+        <AssociationConnector Association="Import_PRModel.FK_Product__Item_name_" ManuallyRouted="false" />
+        <AssociationConnector Association="Import_PRModel.FK_Product__Manufacturer_" ManuallyRouted="false" />
+        <AssociationConnector Association="Import_PRModel.FK_Orders__Order_status_" ManuallyRouted="false" />
+        <AssociationConnector Association="Import_PRModel.FK_Orders__Pickup_point_" ManuallyRouted="false" />
+        <AssociationConnector Association="Import_PRModel.FK_Orders__Product_" ManuallyRouted="false" />
+        <AssociationConnector Association="Import_PRModel.FK_Orders__Users_" ManuallyRouted="false" />
+        <AssociationConnector Association="Import_PRModel.FK_Product__Product_category_" ManuallyRouted="false" />
+        <AssociationConnector Association="Import_PRModel.FK_Product__Size_range_" ManuallyRouted="false" />
+        <AssociationConnector Association="Import_PRModel.FK_Product__Suplier_" ManuallyRouted="false" />
+        <AssociationConnector Association="Import_PRModel.FK_Products_sizes__Product_" ManuallyRouted="false" />
+        <AssociationConnector Association="Import_PRModel.FK_Users__Role_" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
