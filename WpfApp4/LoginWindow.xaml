@@ -6,7 +6,6 @@
         mc:Ignorable="d">
     <Grid Margin="25">
         <StackPanel VerticalAlignment="Center">
-            <!-- Логотип компании из ресурсов -->
             <Image Source="/Resources/logo.png" Height="70" Margin="0,0,0,15" Stretch="Uniform"/>
 
             <TextBlock Text="Вход в систему" FontSize="22" FontWeight="Bold"

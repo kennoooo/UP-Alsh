@@ -1,7 +1,7 @@
 ﻿using System.Linq;
 using System.Windows;
 
-namespace WpfApp4 // Убедитесь, что совпадает с именем вашего проекта
+namespace WpfApp4 
 {
     public partial class LoginWindow : Window
     {

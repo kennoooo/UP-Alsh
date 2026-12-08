@@ -1,7 +1,7 @@
 ﻿using System.Linq;
 using System.Windows;
 
-namespace WpfApp4 // Убедитесь, что совпадает с именем вашего проекта
+namespace WpfApp4
 {
     public partial class ProductsWindow : Window
     {
@@ -14,7 +14,6 @@ namespace WpfApp4 // Убедитесь, что совпадает с имене
 
         private void ConfigureUserInterface()
         {
-            // Если вошел Гость (Core.CurrentUser == null)
             if (Core.CurrentUser == null)
             {
                 UserNameTextBlock.Text = "Гость";
@@ -25,22 +24,21 @@ namespace WpfApp4 // Убедитесь, что совпадает с имене
                 return;
             }
 
-            // Если вошел авторизованный пользователь — выводим ФИО в правый верхний угол
             UserNameTextBlock.Text = Core.CurrentUser.User_Name?.Trim();
 
             switch (Core.CurrentUser.User_role_ID)
             {
-                case 1: // Администратор
+                case 1:
                     RoleTitleTextBlock.Text = "Панель администратора";
                     OrdersButton.Visibility = Visibility.Visible;
                     AddProductButton.Visibility = Visibility.Visible;
                     EditProductButton.Visibility = Visibility.Visible;
                     break;
-                case 2: // Менеджер
+                case 2: 
                     RoleTitleTextBlock.Text = "Панель менеджера";
                     OrdersButton.Visibility = Visibility.Visible;
                     break;
-                case 3: // Авторизированный клиент
+                case 3: 
                     RoleTitleTextBlock.Text = "Каталог товаров (Клиент)";
                     break;
             }
@@ -48,7 +46,6 @@ namespace WpfApp4 // Убедитесь, что совпадает с имене
 
         private void LoadProducts()
         {
-            // Загрузка всех товаров из БД в ListView
             ProductsListView.ItemsSource = Core.DB.Product_.ToList();
         }
 

@@ -12,17 +12,14 @@
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
 
-        <!-- Шапка окна -->
         <Border Grid.Row="0" Background="#7FFF00" Padding="15,10">
             <Grid>
-                <!-- Левая часть: Логотип и заголовок текущей роли -->
                 <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
                     <Image Source="/Resources/logo.png" Height="45" Margin="0,0,15,0" Stretch="Uniform"/>
                     <TextBlock x:Name="RoleTitleTextBlock" Text="Каталог товаров"
                                FontSize="20" FontWeight="Bold" VerticalAlignment="Center"/>
                 </StackPanel>
 
-                <!-- Правый верхний угол: ФИО пользователя и кнопка выхода -->
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
                     <TextBlock x:Name="UserNameTextBlock" Text="Гость" FontSize="15"
                                FontWeight="Bold" VerticalAlignment="Center" Margin="0,0,15,0"/>
@@ -32,7 +29,6 @@
             </Grid>
         </Border>
 
-        <!-- Панель инструментов для ролей (Менеджер и Администратор) -->
         <StackPanel x:Name="RolePanel" Grid.Row="1" Orientation="Horizontal" Margin="15,10,15,0">
             <Button x:Name="OrdersButton" Content="Просмотр заказов" Height="32" Padding="15,0"
                     Margin="0,0,10,0" Background="#00FA9A" FontSize="14" Visibility="Collapsed"/>
@@ -42,7 +38,6 @@
                     Background="#00FA9A" FontSize="14" Visibility="Collapsed"/>
         </StackPanel>
 
-        <!-- Список товаров из БД -->
         <ListView x:Name="ProductsListView" Grid.Row="2" Margin="15"
                   HorizontalContentAlignment="Stretch"
                   ScrollViewer.HorizontalScrollBarVisibility="Disabled">
@@ -57,7 +52,6 @@
 
             <ListView.ItemTemplate>
                 <DataTemplate>
-                    <!-- Карточка товара с фоном по условию скидки / наличия (RowBackground) -->
                     <Border BorderBrush="#808080" BorderThickness="1"
                             Background="{Binding RowBackground}" Padding="10">
                         <Grid>
@@ -67,38 +61,32 @@
                                 <ColumnDefinition Width="150"/>
                             </Grid.ColumnDefinitions>
 
-                            <!-- Колонка 1: Фото товара (из папки Photos или picture.png) -->
                             <Border Grid.Column="0" BorderBrush="#CCCCCC" BorderThickness="1"
                                     Width="115" Height="115" Background="White" VerticalAlignment="Center">
                                 <Image Source="{Binding ImagePath}" Stretch="Uniform" Margin="4"/>
                             </Border>
 
-                            <!-- Колонка 2: Характеристики товара -->
                             <StackPanel Grid.Column="1" Margin="15,0" VerticalAlignment="Center">
-                                <!-- Категория | Наименование товара -->
+
                                 <TextBlock FontSize="15" FontWeight="Bold" TextWrapping="Wrap">
                                     <Run Text="{Binding CategoryTitle, Mode=OneWay}"/>
                                     <Run Text=" | "/>
                                     <Run Text="{Binding ItemTitle, Mode=OneWay}"/>
                                 </TextBlock>
 
-                                <!-- Описание товара -->
                                 <TextBlock Text="{Binding Product_description}" TextWrapping="Wrap"
                                            Margin="0,4,0,0" FontSize="13"/>
 
-                                <!-- Производитель -->
                                 <TextBlock Margin="0,3,0,0" FontSize="13">
                                     <Run Text="Производитель: " FontWeight="Bold"/>
                                     <Run Text="{Binding ManufacturerTitle, Mode=OneWay}"/>
                                 </TextBlock>
 
-                                <!-- Поставщик -->
                                 <TextBlock Margin="0,2,0,0" FontSize="13">
                                     <Run Text="Поставщик: " FontWeight="Bold"/>
                                     <Run Text="{Binding SupplierTitle, Mode=OneWay}"/>
                                 </TextBlock>
 
-                                <!-- Цена: старая (красная перечеркнутая) + итоговая (черная) -->
                                 <StackPanel Orientation="Horizontal" Margin="0,3,0,0">
                                     <TextBlock Text="Цена: " FontWeight="Bold" FontSize="13"/>
                                     <TextBlock Text="{Binding Price, StringFormat={}{0:N2} руб.}"
@@ -109,20 +97,17 @@
                                                Foreground="Black" FontWeight="Bold" FontSize="13"/>
                                 </StackPanel>
 
-                                <!-- Единица измерения -->
                                 <TextBlock Margin="0,2,0,0" FontSize="13">
                                     <Run Text="Единица измерения: " FontWeight="Bold"/>
                                     <Run Text="{Binding UnitName, Mode=OneWay}"/>
                                 </TextBlock>
 
-                                <!-- Количество на складе -->
                                 <TextBlock Margin="0,2,0,0" FontSize="13">
                                     <Run Text="Количество на складе: " FontWeight="Bold"/>
                                     <Run Text="{Binding TotalQuantity, Mode=OneWay}"/>
                                 </TextBlock>
                             </StackPanel>
 
-                            <!-- Колонка 3: Действующая скидка -->
                             <Border Grid.Column="2" BorderBrush="#808080" BorderThickness="1,0,0,0" Padding="10,0">
                                 <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
                                     <TextBlock Text="Действующая скидка" TextWrapping="Wrap"
